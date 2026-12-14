@@ -1,0 +1,25 @@
+# Environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS files
+.DS_Store
+
+# Secrets & local runtime state
+.env
+*.fit
+!tests/fixtures/*.fit
+*.log
+.mywhoosh-exporter/
+garmin_tokens/
+mywhoosh_session.json
+uploaded.json
