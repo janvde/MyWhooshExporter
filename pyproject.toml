@@ -7,6 +7,7 @@ name = "mywhoosh-exporter"
 version = "0.1.0"
 description = "Fetch or load MyWhoosh cycling activities, patch FIT metadata for Garmin Training Load, and upload to Garmin Connect."
 readme = "README.md"
+license = "MIT"
 requires-python = ">=3.11"
 dependencies = [
     "fit-tool>=0.9.13",
